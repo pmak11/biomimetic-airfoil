@@ -26,7 +26,7 @@ I am extending the study to investigate stall onset and stall margin. Priorities
 
 ## Wing geometry
 
-The STL preserves the original mesh. Interpret its coordinates in millimeters. The mesh has a 101.6 mm span, a 101.6 mm mean chord and four leading-edge cycles with a 5.08 mm amplitude. The preprint uses 101 mm and 5.05 mm as its nominal dimensions. The results above use the preprint’s original calculations.
+The STL preserves the original mesh. Interpret its coordinates in millimeters. The mesh has a 101.6 mm span, a 101.6 mm mean chord and four leading-edge cycles with a ~5.08 mm amplitude. 
 
 ## Model credits
 
